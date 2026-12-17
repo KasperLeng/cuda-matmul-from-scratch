@@ -1,0 +1,5 @@
+# Only tool configuration lives here; the project is run in place, not installed.
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]

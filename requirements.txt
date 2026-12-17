@@ -1,0 +1,5 @@
+# torch with CUDA is preinstalled on Colab and Kaggle; install it yourself elsewhere.
+torch
+ninja        # used by torch.utils.cpp_extension to build the kernels
+pytest
+matplotlib

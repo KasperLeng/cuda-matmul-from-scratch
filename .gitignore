@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+.ipynb_checkpoints/
+build/
+*.o
+*.so
+# results/ is committed on purpose (CSV, charts, ncu reports), so reviewers can see them.
