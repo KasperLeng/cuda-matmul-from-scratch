@@ -6,7 +6,7 @@ An FP32 matrix multiply (SGEMM, `C = A @ B`) written in CUDA and optimized in si
 - **benchmarked** against cuBLAS with CUDA events, and
 - **profiled** with Nsight Compute to find what limits it, which decides the next step.
 
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/YOUR-USERNAME/cuda-matmul-from-scratch/blob/main/notebooks/colab.ipynb)
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/KasperLeng/cuda-matmul-from-scratch/blob/main/notebooks/colab.ipynb)
 
 ## Results
 
